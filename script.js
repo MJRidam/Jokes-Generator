@@ -635,3 +635,9 @@ document.addEventListener("mousemove", function(e) {
     }
 
 });
+
+let addYourIdeasBtn = document.getElementById("addyourideasBtn");
+
+addYourIdeasBtn.addEventListener("click", function() {
+    window.location.href = "mailto:mjridam@gmail.com?subject=Jokes Generator Ideas&body=Hi, I have some ideas for the Jokes Generator. Here they are: ";
+});

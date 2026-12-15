@@ -8,4 +8,5 @@
 - The jokes comes instantly when you press a button.
 - This website has a simple and clean interface and UI.
 - If you want to copy the joke you generate, there is a copy joke button which automatically copies the joke in your clipboard.
+- There is a light mode button in the interface.
 - If you want to visit my github profile here is the link: https://github.com/MJRidam
