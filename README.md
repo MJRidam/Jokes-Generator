@@ -9,4 +9,5 @@
 - This website has a simple and clean interface and UI.
 - If you want to copy the joke you generate, there is a copy joke button which automatically copies the joke in your clipboard.
 - There is a light mode button in the interface.
+- If you want to add your custom joke you can press a button on the bottom left corner which takes you to gmail and prepares a interface to mail me automatically.
 - If you want to visit my github profile here is the link: https://github.com/MJRidam
